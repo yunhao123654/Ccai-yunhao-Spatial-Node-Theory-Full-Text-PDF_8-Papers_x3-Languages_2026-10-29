@@ -3,7 +3,9 @@
 **正式存档以 Zenodo 为准，本仓库为 PDF 阅读版。**
 DOI 索引仓库：https://github.com/yunhao123654/Ccai-yunhao-Spatial-Node-Theory-Papers-Index_11-DOIs_Zenodo-Official_2026-10-28
 
-- **作者 / Author**：Ccai-yunhao / 蔡云豪
+- **作者 / Author**：Ccai-yunhao / 蔡云豪（独立研究者，Independent Researcher）
+
+- **著作权 / Copyright**：全部 8 篇论文均为作者本人独立创作（由 AI 辅助完成文字工作），著作权归蔡云豪个人所有，与任何公司无关。
 
 - **联系方式 / Contact**：yunhao12a@outlook.com ／ 190665521@qq.com
 
@@ -38,7 +40,7 @@ DOI 索引仓库：https://github.com/yunhao123654/Ccai-yunhao-Spatial-Node-Theo
 
 ## 三、English Summary
 
-This repository hosts the PDF reading copies of 8 papers in the Spatial Node Theory series by **Ccai-yunhao (蔡云豪)**, Yuncheng Yunlianxingji IoT Technology Co., Ltd. Contact: yunhao12a@outlook.com / 190665521@qq.com. Each paper is provided in three versions: Chinese (`_01_ZH.pdf`), bilingual Chinese-English (`_02_ZH-EN.pdf`), and English (`_03_EN.pdf`). The permanent archival records with concept DOIs are on Zenodo (see the table above). Licensing: six papers are CC BY-NC-ND 4.0, "SunTime" is CC BY-NC 4.0, and "Aircraft" is All Rights Reserved. The formal archive is Zenodo; this repository is the PDF reading copy.
+This repository hosts the PDF reading copies of 8 papers in the Spatial Node Theory series, **solely authored by Ccai-yunhao (蔡云豪)** as an independent researcher. All papers were created independently by the author personally (with AI-assisted drafting); copyright belongs to the author himself, not to any company. Contact: yunhao12a@outlook.com / 190665521@qq.com. Each paper is provided in three versions: Chinese (`_01_ZH.pdf`), bilingual Chinese-English (`_02_ZH-EN.pdf`), and English (`_03_EN.pdf`). The permanent archival records with concept DOIs are on Zenodo (see the table above). Licensing: six papers are CC BY-NC-ND 4.0, "SunTime" is CC BY-NC 4.0, and "Aircraft" is All Rights Reserved. The formal archive is Zenodo; this repository is the PDF reading copy.
 
 ---
 
