@@ -4,7 +4,7 @@
 DOI 索引仓库：https://github.com/yunhao123654/Ccai-yunhao-Spatial-Node-Theory-Papers-Index_11-DOIs_Zenodo-Official_2026-10-28
 
 - **作者 / Author**：Ccai-yunhao / 蔡云豪
-- **机构 / Affiliation**：Yuncheng Yunlianxingji IoT Technology Co., Ltd.
+
 - **联系方式 / Contact**：yunhao12a@outlook.com ／ 190665521@qq.com
 
 ---
